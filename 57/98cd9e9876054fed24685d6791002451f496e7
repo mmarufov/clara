@@ -1,0 +1,141 @@
+.github/workflows/ci.yml
+  s_d58edc382e3df5::t_5a12fc032953f0 1-26
+.gitignore
+  s_d58edc382e3df5::t_a3e2ff84b7fbc1 1-15
+.prettierrc
+  s_d58edc382e3df5::t_1ca1bb4f444797 1
+README.md
+  s_d58edc382e3df5::t_4e417b95c697b0 1-90
+apps/web/AGENTS.md
+  s_d58edc382e3df5::t_d4e15203baf387 1-17
+apps/web/app/custom-trace.tsx
+  s_d58edc382e3df5::t_783fb1c7188832 1-143
+apps/web/app/decision-table.tsx
+  s_d58edc382e3df5::t_829b382d6db34c 1-94
+apps/web/app/dialogs.css
+  s_d58edc382e3df5::t_87aff44a9893d3 1-582
+apps/web/app/icon.svg
+  s_d58edc382e3df5::t_203f25bb2d137b 1-15
+apps/web/app/lab.ts
+  s_d58edc382e3df5::t_af0064fa7d8e6b 1-188
+apps/web/app/layout.tsx
+  s_d58edc382e3df5::t_1192dcf2c52c75 1-29
+apps/web/app/page.tsx
+  s_d58edc382e3df5::t_d773853a26fdf9 1-16
+apps/web/app/panels.tsx
+  s_d58edc382e3df5::t_302f6732968123 1-378
+apps/web/app/playground.tsx
+  s_d58edc382e3df5::t_19971a67a1f242 1-703
+apps/web/app/search.worker.ts
+  s_d58edc382e3df5::t_5b83548295f637 1-2
+apps/web/app/sidebar.tsx
+  s_d58edc382e3df5::t_4c5b9ad7e04225 1-238
+apps/web/app/style.css
+  s_d58edc382e3df5::t_afad130a1a6077 1-1334
+apps/web/app/ticket.tsx
+  s_d58edc382e3df5::t_e1eff55df2d530 1-110
+apps/web/app/timeline.css
+  s_d58edc382e3df5::t_3039a3ddc5388f 1-432
+apps/web/app/timeline.tsx
+  s_d58edc382e3df5::t_6ac1f61ee162de 1-289
+apps/web/next.config.ts
+  s_d58edc382e3df5::t_c71ee67da81ce5 1-7
+apps/web/package.json
+  s_d58edc382e3df5::t_7c633b01b26bb6 1-31
+apps/web/postcss.config.mjs
+  s_d58edc382e3df5::t_9d4f25c650aa8d 1
+apps/web/public/anton-license.txt
+  s_d58edc382e3df5::t_0e9e3282420abf 1-93
+apps/web/tsconfig.json
+  s_d58edc382e3df5::t_ab6029c03f1657 1-26
+package.json
+  s_d58edc382e3df5::t_7f08705b63e1db 1-29
+packages/agent/.gitignore
+  s_d58edc382e3df5::t_1da41363600160 1
+packages/agent/README.md
+  s_d58edc382e3df5::t_84cb30166bf739 1-65
+packages/agent/agent.test.ts
+  s_d58edc382e3df5::t_9c7fa5c38940f6 1-109
+packages/agent/cli.ts
+  s_d58edc382e3df5::t_bd21310342d5ed 1-91
+packages/agent/index.ts
+  s_d58edc382e3df5::t_a3d9e816ead53a 1-130
+packages/agent/package.json
+  s_d58edc382e3df5::t_9f1d938a2916d0 1-25
+packages/agent/replay.ts
+  s_d58edc382e3df5::t_27f40db40f1c4d 1-55
+packages/agent/tsconfig.json
+  s_d58edc382e3df5::t_733e20c24c47c1 1-13
+packages/agent/vitest.config.ts
+  s_d58edc382e3df5::t_3b7e4904d1c2cb 1-7
+packages/agent/workflows/evaluate.ts
+  s_d58edc382e3df5::t_eaf82aef640f93 1-36
+packages/engine/README.md
+  s_d58edc382e3df5::t_99b0f0b563e891 1-104
+packages/engine/index.test.ts
+  s_d58edc382e3df5::t_9b97b979f93b83 1-247
+packages/engine/index.ts
+  s_d58edc382e3df5::t_da250018e0dc69 1-489
+packages/engine/package.json
+  s_d58edc382e3df5::t_bab7d807c3580b 1-26
+packages/engine/tsconfig.json
+  s_d58edc382e3df5::t_44f8431b90a0f6 1-15
+packages/engine/tsconfig.test.json
+  s_d58edc382e3df5::t_b9b705c3fec3d5 1-5
+packages/sdk/README.md
+  s_d58edc382e3df5::t_e61712bea2d88e 1-112
+packages/sdk/bin/clara.mjs
+  s_d58edc382e3df5::t_09262010fcdd0e 1-14
+packages/sdk/examples/notifications.ts
+  s_d58edc382e3df5::t_9db309a98b4d3a 1-47
+packages/sdk/package.json
+  s_d58edc382e3df5::t_43d8307e485d16 1-50
+packages/sdk/src/cli.ts
+  s_d58edc382e3df5::t_4241c3b88efbcc 1-137
+packages/sdk/src/index.ts
+  s_d58edc382e3df5::t_8e39180e1078fd 1-209
+packages/sdk/src/server/experiments.ts
+  s_d58edc382e3df5::t_1feddef814aa8f 1-56
+packages/sdk/src/vitest.ts
+  s_d58edc382e3df5::t_bdb457390fcf71 1-32
+packages/sdk/test/cli.test.ts
+  s_d58edc382e3df5::t_3f34c99c896c4e 1-53
+packages/sdk/test/experiments.test.ts
+  s_d58edc382e3df5::t_17edfd458439b8 1-26
+packages/sdk/test/postgres.ts
+  s_d58edc382e3df5::t_f08901c8033d14 1-160
+packages/sdk/test/sdk.test.ts
+  s_d58edc382e3df5::t_f78e80396d8b81 1-167
+packages/sdk/tsconfig.json
+  s_d58edc382e3df5::t_5a525dfc97fdf9 1-16
+packages/sdk/tsconfig.test.json
+  s_d58edc382e3df5::t_4e02675116d5ae 1-5
+playwright.config.ts
+  s_d58edc382e3df5::t_30bbe81169d69d 1-21
+pnpm-lock.yaml
+  s_d58edc382e3df5::t_f04f0bd151d841 1-5012
+pnpm-workspace.yaml
+  s_d58edc382e3df5::t_ec482da87bb40c 1-16
+scripts/record.mjs
+  s_d58edc382e3df5::t_a3335dcc0dce18 1-104
+tests/playground.spec.ts
+  s_d58edc382e3df5::t_a40431e95b5ea4 1-327
+turbo.json
+  s_d58edc382e3df5::t_929e0846a694c8 1-8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "5798cd9e9876054fed24685d6791002451f496e7",
+  "prompts": {},
+  "sessions": {
+    "s_d58edc382e3df5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2608d-647c-72e2-9398-86026ffaf4f8",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Muhammadjon Marufov <marufov254@gmail.com>"
+    }
+  }
+}
