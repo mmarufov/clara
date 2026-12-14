@@ -1,0 +1,50 @@
+{
+  "name": "@clara/sdk",
+  "version": "0.1.0",
+  "description": "Deterministic agent failure checks, reproduction and Vitest helpers",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./vitest": "./src/vitest.ts"
+  },
+  "bin": {
+    "clara": "./bin/clara.mjs"
+  },
+  "files": [
+    "bin",
+    "dist",
+    "examples"
+  ],
+  "publishConfig": {
+    "exports": {
+      ".": "./dist/index.js",
+      "./vitest": "./dist/vitest.js"
+    }
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit && tsc -p tsconfig.test.json",
+    "test": "vitest run",
+    "test:postgres": "node --import tsx test/postgres.ts",
+    "clara": "node bin/clara.mjs"
+  },
+  "dependencies": {
+    "@clara/engine": "workspace:*",
+    "tsx": "^4.20.0"
+  },
+  "devDependencies": {
+    "@types/pg": "^8.15.0",
+    "pg": "^8.16.0"
+  },
+  "peerDependencies": {
+    "vitest": ">=3"
+  },
+  "peerDependenciesMeta": {
+    "vitest": {
+      "optional": true
+    }
+  }
+}

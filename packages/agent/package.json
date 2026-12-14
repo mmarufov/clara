@@ -1,0 +1,25 @@
+{
+  "name": "@clara/agent",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./index.ts",
+    "./replay": "./replay.ts",
+    "./workflow": "./workflows/evaluate.ts"
+  },
+  "scripts": {
+    "agent": "tsx cli.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@clara/engine": "workspace:*",
+    "ai": "7.1.5",
+    "workflow": "5.10.1",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@workflow/vitest": "5.0.23"
+  }
+}

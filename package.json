@@ -1,0 +1,29 @@
+{
+  "name": "clara-lab",
+  "private": true,
+  "packageManager": "pnpm@11.24.0",
+  "type": "module",
+  "scripts": {
+    "dev": "pnpm --filter @clara/web dev",
+    "build": "turbo run build",
+    "start": "pnpm --filter @clara/web start",
+    "test": "turbo run test",
+    "typecheck": "turbo run typecheck",
+    "test:e2e": "playwright test",
+    "clara": "node packages/sdk/bin/clara.mjs",
+    "agent": "pnpm --filter @clara/agent agent",
+    "demo": "node scripts/record.mjs",
+    "test:postgres": "pnpm --filter @clara/sdk test:postgres"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.0",
+    "fast-check": "4.11.0",
+    "tsx": "4.21.0",
+    "turbo": "2.11.14",
+    "typescript": "5.9.3",
+    "@types/node": "^24.0.0",
+    "vitest": "5.1.2",
+    "prettier": "^3.6.0",
+    "@clara/sdk": "workspace:*"
+  }
+}
